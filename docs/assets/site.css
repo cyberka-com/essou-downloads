@@ -144,7 +144,7 @@ h2 { font-family: var(--display); font-weight: 800; font-size: clamp(1.9rem, 3.6
 .telecharger { background: var(--night); color: #fff; }
 .telecharger h2 { color: #fff; }
 .telecharger .intro { color: #c9dcf0; }
-.plateformes { display: grid; grid-template-columns: 1.3fr 1fr 1fr 1fr; gap: 1.25rem; }
+.plateformes { display: grid; grid-template-columns: 1.3fr 1fr 1fr; gap: 1.5rem; }
 .plateforme { border: 1px solid var(--night-2); border-radius: 16px; padding: 1.6rem; background: rgba(255,255,255,.03); }
 .plateforme.principale { background: var(--blue); border-color: var(--blue); }
 .plateforme h3 { font-family: var(--display); font-weight: 600; font-size: 1.35rem; margin: 0 0 .4rem; }
